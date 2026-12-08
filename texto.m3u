@@ -1,0 +1,67 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-name="ESPN" group-title="Deportes",ESPN
+https://bmf0aw9u.fubo18.com/espn/mono.m3u8?token=56e3cf2c0ef13cf667475fff7c325aded7cc8515-68-1796730281-1796712281
+
+#EXTINF:-1 tvg-name="ESPN 2" group-title="Deportes",ESPN 2
+https://ym9yzq.fubo18.com/espn2/mono.m3u8?token=20a83a28548db3144030a7ce7d220eca6ddd60a9-8-1796730411-1796712411
+
+#EXTINF:-1 tvg-name="ESPN 3" group-title="Deportes",ESPN 3
+https://b2zmawnpyww.fubo18.com/espn3/mono.m3u8?token=ef66a8a8044769f2ea2d1d9da4b955559e0ad97f-b6-1796730440-1796712440
+
+#EXTINF:-1 tvg-name="ESPN 4" group-title="Deportes",ESPN 4
+https://bgvnzw5k.fubo18.com/espn4/mono.m3u8?token=9d47dca5aed26e4f55f489b5c8225bab289187d1-8f-1796730524-1796712524
+
+#EXTINF:-1 tvg-name="ESPN 5" group-title="Deportes",ESPN 5
+https://c2f2zq.fubo18.com/espn5/mono.m3u8?token=4c0b6857c88f42f214a292eaeb00a2ae5cc99649-9c-1796730541-1796712541
+
+#EXTINF:-1 tvg-name="ESPN 6" group-title="Deportes",ESPN 6
+https://ewvz.fubo18.com/espn6/mono.m3u8?token=3fdd0467dadf5dc2641bf0a626bfcd80647cef64-51-1796730556-1796712556
+
+#EXTINF:-1 tvg-name="ESPN 7" group-title="Deportes",ESPN 7
+https://ym9yzq.fubo18.com/espn7/mono.m3u8?token=74ade67c61999436da52146393d6a9eeee6d9928-6f-1796730573-1796712573
+
+#EXTINF:-1 tvg-name="ESPN Deportes" group-title="Deportes",ESPN Deportes
+https://dw5pdgvk.fubo18.com/espndeportes/mono.m3u8?token=51b2d6384f0809385e4cb83ad4efd7597d2f5e32-ef-1796730585-1796712585
+
+#EXTINF:-1 tvg-name="Telemundo" group-title="Entretenimiento",Telemundo
+https://ewvz.fubo18.com/telemundo/mono.m3u8?token=e61b2f4c6102b3372b9899570bc6bad07570f02f-8a-1796730594-1796712594
+
+#EXTINF:-1 tvg-name="DSports Plus" group-title="Deportes",DSports Plus
+https://ym9yzq.fubo18.com/dsportsplus/mono.m3u8?token=7fed42a21af664052b729f6b7f49c1eb050e1adf-8-1796730604-1796712604
+
+#EXTINF:-1 tvg-name="DSports Argentina" group-title="Deportes",DSports Argentina
+https://yxdlc29tzq.fubo18.com/dsportsar/mono.m3u8?token=87b3c4295b0e5d4e986f79d70ac5a1728d6e5480-b6-1796730629-1796712629
+
+#EXTINF:-1 tvg-name="DSports 2" group-title="Deportes",DSports 2
+https://yxdlc29tzq.fubo18.com/dsports2/mono.m3u8?token=3fbb82581aa2f425d705e6b33c96cf3f7a324c1c-f2-1796730641-1796712641
+
+#EXTINF:-1 tvg-name="ESPN México" group-title="Deportes",ESPN México
+https://b2zmawnpyww.fubo18.com/espnmx/mono.m3u8?token=3a3aea45946187d601eaf8b4983c0091020b0e08-f7-1796730828-1796712828
+
+#EXTINF:-1 tvg-name="ESPN 2 México" group-title="Deportes",ESPN 2 México
+https://yxdlc29tzq.fubo18.com/espn2mx/mono.m3u8?token=af6edfd780983f72f242e5c4d74f8e17e6dddb31-f9-1796730856-1796712856
+
+#EXTINF:-1 tvg-name="ESPN 3 México" group-title="Deportes",ESPN 3 México
+https://c2f2zq.fubo18.com/espn3mx/mono.m3u8?token=23f0695dafb2ee05aec9224f617c6e1a5ffd4b2a-ea-1796730877-1796712877
+
+#EXTINF:-1 tvg-name="ESPN 4 México" group-title="Deportes",ESPN 4 México
+https://c2f2zq.fubo18.com/espn4mx/mono.m3u8?token=190a7370b385cbe742ac7d2d4a1766fa5c0c46b5-79-1796730911-1796712911
+
+#EXTINF:-1 tvg-name="TUDN" group-title="Deportes",TUDN
+https://ewvz.fubo18.com/tudn/mono.m3u8?token=b9ae5bcf13a350f787edb0d3abd16254d1fcce6e-b8-1796731031-1796713031
+
+#EXTINF:-1 tvg-name="TUDN México" group-title="Deportes",TUDN México
+https://bgvnzw5k.fubo18.com/tudn_mx/mono.m3u8?token=59462a9f5ef11c7fe032663d20639e3ddec5bcb3-cd-1796731048-1796713048
+
+#EXTINF:-1 tvg-name="Movistar" group-title="Deportes",Movistar
+https://6.ftlly.com/movistar/mono.m3u8?token=df8472b1f913bd0a2de8b9a55595a24e8984c736-74-1796731143-1796713143
+
+#EXTINF:-1 tvg-name="Fox Sports México" group-title="Deportes",Fox Sports México
+https://c2f2zq.fubo18.com/foxsportsmx/mono.m3u8?token=8ced04635986182fca9e399377eab8092fe42136-df-1796731254-1796713254
+
+#EXTINF:-1 tvg-name="Fox Sports 2 México" group-title="Deportes",Fox Sports 2 México
+https://bgvnzw5k.fubo18.com/foxsports2mx/mono.m3u8?token=db7a4eb29a2da0bb4c819029809004b1a549e1bc-cd-1796731267-1796713267
+
+#EXTINF:-1 tvg-name="Fox Sports 3 México" group-title="Deportes",Fox Sports 3 México
+https://yxdlc29tzq.fubo18.com/foxsports3mx/mono.m3u8?token=6aff01445059275fb5c0a03a597c60da34b377e6-41-1796731277-1796713277
